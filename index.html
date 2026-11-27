@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Neighborhood Electrician, Plumber and Home Repair Booking System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="top">
+    <h1>LPU SERVICE HUB</h1>
+    <p>Background-verified local tradespeople at your door, with prices shown before you book.</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>What needs fixing?</h2>
+      <div id="service-grid" class="grid"></div>
+    </section>
+
+    
+    <section class="panel" id="rate-section" hidden>
+      <h2 id="rate-title">Rate card</h2>
+      <p id="rate-inspection" class="inspection"></p>
+      <table>
+        <thead><tr><th>Repair</th><th>Estimated fee</th></tr></thead>
+        <tbody id="rate-rows"></tbody>
+      </table>
+      <p class="hint">Estimates cover labour. The technician confirms the final amount after inspection, before starting work.</p>
+    </section>
+
+    
+    <section class="panel">
+      <h2>Book a visit</h2>
+      <form id="booking-form">
+        <label>Service
+          <select id="service-select"></select>
+        </label>
+        <label>Your name
+          <input type="text" id="name" placeholder="e.g. SHRUTI MISHRA">
+        </label>
+        <label>Address
+          <input type="text" id="address" placeholder="House no., street, area">
+        </label>
+        <label>Preferred time slot
+          <select id="slot">
+            <option value="">Choose a slot</option>
+            <option>Morning, 9 am to 12 pm</option>
+            <option>Afternoon, 12 pm to 4 pm</option>
+            <option>Evening, 4 pm to 8 pm</option>
+          </select>
+        </label>
+        <label>Describe the problem
+          <textarea id="problem" rows="4" placeholder="e.g. Kitchen tap leaks even when closed"></textarea>
+        </label>
+        <button type="submit" class="btn">Book Technician</button>
+        <p id="form-error" class="error" role="alert"></p>
+      </form>
+    </section>
+
+    
+    <section id="confirm" hidden>
+      <article class="tech-card">
+        <div id="photo" class="photo" aria-hidden="true">?</div>
+        <div class="tech-info">
+          <p class="small">Technician assigned</p>
+          <h3 id="tech-name">Name</h3>
+          <span class="badge">&#10003; Verified</span>
+          <p id="tech-role"></p>
+          <p id="tech-visit"></p>
+          <p id="tech-ref" class="small"></p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
